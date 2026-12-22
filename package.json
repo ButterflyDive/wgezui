@@ -1,0 +1,31 @@
+{
+  "name": "liquidity-floor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Uniswap v4 hook that makes each liquidity provider keep a fixed fraction of every position in place until a pool-wide unlock date, enforced per position.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/liquidity-floor.git"
+  },
+  "homepage": "https://liquidity-floor.pages.dev",
+  "keywords": [
+    "uniswap",
+    "uniswap-v4",
+    "uniswap-hooks",
+    "uniswap-v4-hooks",
+    "solidity",
+    "foundry",
+    "defi",
+    "amm",
+    "liquidity-lock",
+    "liquidity-provision",
+    "lp-economics",
+    "rug-resistance"
+  ],
+  "scripts": {
+    "build": "node web/build.mjs",
+    "contracts:build": "forge build",
+    "contracts:test": "forge test"
+  }
+}
